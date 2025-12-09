@@ -1,0 +1,242 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.controls button {
+    padding: 10px 20px;
+    background: #2563eb;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.controls button:hover { background: #1d4ed8; }
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.statCard {
+    flex: 1;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+}
+
+.value {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #334155;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.bar div {
+    height: 10px;
+    background: #22c55e;
+    width: 0%;
+    transition: 0.3s;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+.processList, .addProcess {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.processCard {
+    background: #0f172a;
+    border: 1px solid #334155;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.logBox {
+    background: #0f172a;
+    padding: 10px;
+    height: 200px;
+    overflow-y: auto;
+    border-radius: 8px;
+    border: 1px solid #334155;
+}
+#addBtn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+#addBtn:hover {
+    background: linear-gradient(135deg, #60a5fa, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+}
+.processCard button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.processCard button:nth-child(1) {
+    background: #3b82f6;
+    color: white;
+}
+
+.processCard button:nth-child(1):hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.processCard button:nth-child(2) {
+    background: #ef4444;
+    color: white;
+}
+
+.processCard button:nth-child(2):hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+}
+
+.statCard {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+.statCard h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.statCard .statusLine,
+.statCard .text-sm div {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #e2e8f0;
+}
+
+.statCard span {
+    font-weight: 600;
+    color: #93c5fd; 
+}
+
+#nameInput {
+    width: 90%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border-radius: 10px;
+    background: #0f172a;
+    border: 1.5px solid #334155;
+    color: white;
+    transition: all 0.25s ease;
+}
+
+#nameInput::placeholder {
+    color: #8fa3b8;
+    font-size: 15px;
+    opacity: 0.85;
+    letter-spacing: 0.5px;
+}
+
+#nameInput:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+    transform: translateY(-1px);
+}
+
+.hero-header {
+    background: linear-gradient(145deg, #1e293b, #273349);
+    border-radius: 22px;
+    padding: 50px 30px;
+    text-align: center;
+    margin-bottom: 35px;
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.hero-icon-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.hero-icon {
+    font-size: 28px;
+}
+
+.hero-title-small {
+    font-size: 20px;
+    font-weight: 700;
+    color: #3b82f6;
+}
+
+.hero-main-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 5px 0 10px 0;
+    color: #60a5fa;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #cbd5e1;
+    opacity: 0.85;
+}
+
+.hero-header {
+    max-width: 1250px;    
+    margin: 0 auto;      
+}

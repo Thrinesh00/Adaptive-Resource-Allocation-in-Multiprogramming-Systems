@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adaptive Resource Allocation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<div class="hero-header">
+    <div class="hero-icon-title">
+        <span class="hero-icon">⚡️</span>
+        <span class="hero-title-small">Dynamic Resource Manager</span>
+    </div>
+
+    <h1 class="hero-main-title">
+        Adaptive Resource Allocation System
+    </h1>
+
+    <p class="hero-subtitle">
+        Adaptive multiprogramming resource management with real-time optimization
+    </p>
+</div>
+
+<body>
+
+<div class="container">
+
+    <br>
+    <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- System Stats -->
+    <div class="stats">
+        <div class="statCard">
+            <h3>🔳 CPU Utilization</h3>
+            <div class="value" id="cpuValue">0%</div>
+            <div class="bar"><div id="cpuBar"></div></div>
+        </div>
+
+        <div class="statCard">
+            <h3>💾 Memory Utilization</h3>
+            <div class="value" id="memValue">0%</div>
+            <div class="bar"><div id="memBar"></div></div>
+        </div>
+
+        <div class="statCard">
+            <h3 class="font-semibold mb-2">🖥️ System Status</h3>
+            <div class="text-sm space-y-1">
+            <div>Throughput: <span id="throughput">0.00</span></div>
+            <div>Active Processes: <span id="activeProc">3</span></div>
+            <div>Bottlenecks: <span id="bottlenecks">None</span></div>
+        </div>
+</div>
+
+    </div>
+
+    <!-- Layout -->
+    <div class="layout">
+        <!-- Processes List -->
+        <div class="processList">
+            <h2>⚙️ Active Processes</h2>
+            <div id="processContainer"></div>
+        </div>
+
+        <!-- Add Process -->
+        <div class="addProcess">
+            <h2>➕ Add New Process</h2>
+
+            <!-- <button id="addBtn">Add Process</button><br><br> -->
+
+            <input id="nameInput" placeholder="Process Name"><br><br>
+            <label>Priority: <span id="pVal">&nbsp;2</span></label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="range" id="priorityInput" min="1" max="5" value="2"><br><br>
+
+            <label>CPU Demand: <span id="cpuVal">30</span>%</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="range" id="cpuInput" min="10" max="80" value="30"><br><br>
+
+            <label>Memory Demand: <span id="memVal2">30</span>%</label>
+            <input type="range" id="memInput" min="10" max="80" value="30"><br>
+            <br>
+            <button id="addBtn">Add Process</button>
+
+            <br>
+            <h2>📜 System Log</h2>
+            <div id="logBox" class="logBox"></div>
+        </div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
